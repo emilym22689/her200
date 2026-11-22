@@ -102,7 +102,7 @@ landing(){
   const letters=Object.keys(GROUPS).map(k=>`<button class="letter" data-letter="${k}" aria-expanded="${openLetter===k}">${k}<small>${GROUPS[k][0]}</small></button>`).join("");
   let drop="";
   if(openLetter)drop=`<div class="chips">${GROUPS[openLetter][1].map(t=>`<button class="chip" data-topic="${t}" aria-pressed="${S.topics.includes(t)}">${t}</button>`).join("")}</div>`;
-  return `<div class="mascot" style="font-size:54px" aria-hidden="true">🦊</div>
+  return `<div class="mascot" style="font-size:54px" aria-hidden="true">/ᐠ˵- ⩊ -˵マ </div>
   <h1>Hi! What are you curious about?</h1>
   <p class="sub">Tap a letter, then pick any topics that sound fun. You can change them anytime.</p>
   <div class="stem">${letters}</div>${drop}
